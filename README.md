@@ -13,7 +13,7 @@ class JaiVijaiM:
     def __init__(self):
         self.name = "Jai Vijai M"
         self.location = "Chennai, Tamil Nadu, India"
-        self.degree = "B.E. Artificial Intelligence & Data Science"
+        self.degree = "B.Tech. Artificial Intelligence & Data Science"
         self.college = "Chennai Institute of Technology"
         self.stack = ["Python", "C++", "Pandas", "NumPy",
                       "Scikit-learn", "OpenCV", "SQL"]
