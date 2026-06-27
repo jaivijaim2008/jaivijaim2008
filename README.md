@@ -18,7 +18,7 @@ class JaiVijaiM:
         self.stack = ["Python", "C++", "Pandas", "NumPy",
                       "Scikit-learn", "OpenCV", "SQL"]
         self.currently_learning = ["Deep Learning", "Power BI", "Advanced DSA"]
-        self.fun_fact = "Solved 150+ LeetCode problems for fun"
+        self.fun_fact = "Solved 180+ LeetCode problems for fun"
 
     def motto(self):
         return "Learn. Build. Solve. Repeat."
@@ -35,6 +35,7 @@ print(me.motto())
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Data Science & ML**
@@ -85,6 +86,33 @@ print(me.motto())
 ### 💼 Work Experience
 
 <details>
+<summary><b>Artificial Intelligence / Machine Learning Intern — KaizenSpark Tech Pvt. Ltd. (2026 – Present)</b></summary>
+<br>
+
+> `Artificial Intelligence` `Machine Learning` `Mentorship-driven Projects`
+
+- Joined KaizenSpark Tech as an AI/ML Intern to gain hands-on exposure to real-world AI/ML projects
+- Receiving mentorship while building and contributing to live AI/ML solutions
+- Growing technical skills alongside ongoing B.Tech studies in AI & Data Science
+- Actively contributing while learning industry-relevant AI/ML practices
+
+</details>
+
+<details>
+<summary><b>Machine Learning & Data Science Virtual Intern — EduSkills Academy (in association with AICTE, Ministry of Education, Govt. of India) (Apr – Jun 2026)</b></summary>
+<br>
+
+> `Machine Learning` `MLOps` `FastAPI` `Power BI` `Sentiment Analysis`
+
+- Completed an 8-week Machine Learning & Data Science Virtual Internship via the National Internship Portal, hosted at Chennai Institute of Technology
+- Built hands-on proficiency in Machine Learning model development & evaluation, and data preprocessing & feature engineering
+- Worked on MLOps — pipeline automation & model deployment, and sentiment analysis on real-world e-commerce data
+- Developed APIs using FastAPI and built Business Intelligence dashboards using Power BI
+- Strengthened end-to-end ML systems knowledge — from data acquisition to deployment & monitoring in production
+
+</details>
+
+<details>
 <summary><b>Data Analytics Intern — Cognifyz Technologies (2025 – 2026)</b></summary>
 <br>
 
@@ -115,9 +143,11 @@ print(me.motto())
 
 | Project | Stack | Highlights |
 |---|---|---|
-| [**Focus Detection System**](https://github.com/jaivijaim2008) | Python, OpenCV | Real-time focus monitoring using eye & face tracking; auto-plays alert sound on distraction |
-| [**Student Performance Prediction**](https://github.com/jaivijaim2008) | Python, Pandas, Matplotlib, Scikit-learn | Regression model using Study Hours, Attendance, Sleep & Assignments; full preprocessing, feature engineering & evaluation pipeline |
-| [**Smart ATM Balance Checker**](https://github.com/jaivijaim2008) | Python, OpenCV, PySide6, Arduino, PIL | Contactless balance check via NFC + Face Recognition, no PIN needed; elderly-friendly GUI with audio/LED feedback |
+| [**TechSuperstar Site**](https://github.com/jaivijaim2008/techsuperstar-site) | TypeScript | Personal/portfolio web platform built end-to-end by me showcasing tech content and projects |
+| [**Tamil Cinema Hub**](https://github.com/jaivijaim2008/tamil_cinema_hub) | TypeScript | Web platform dedicated to Tamil cinema content, built and maintained independently |
+| [**Focus Detection System**](https://github.com/jaivijaim2008/AI-Projects) | Python, OpenCV | Real-time focus monitoring using eye & face tracking; auto-plays alert sound on distraction |
+| [**Student Performance Prediction**](https://github.com/jaivijaim2008/AI-Projects) | Python, Pandas, Matplotlib, Scikit-learn | Regression model using Study Hours, Attendance, Sleep & Assignments; full preprocessing, feature engineering & evaluation pipeline |
+| [**Smart ATM Balance Checker**](https://github.com/jaivijaim2008/AI-Projects) | Python, OpenCV, PySide6, Arduino, PIL | Contactless balance check via NFC + Face Recognition, no PIN needed; elderly-friendly GUI with audio/LED feedback |
 
 </div>
 
@@ -127,10 +157,13 @@ print(me.motto())
 
 | 🎯 | Achievement | Details |
 |---|---|---|
+| 🚢 | Vibe2Ship Participant | Participated in Vibe2Ship program |
+| 💼 | AI/ML Internship | Joined KaizenSpark Tech Pvt. Ltd. as an AI/ML Intern |
+| 🤖 | EduSkills x AICTE Virtual Internship | Completed ML & Data Science Virtual Internship (8 weeks, National Internship Portal) |
 | 💻 | LeetCode Problem Solving | 150+ problems solved |
 | 📊 | Cognifyz Data Analytics Internship | Successfully completed |
 | 🤖 | Tata Gen AI Job Simulation | Successfully completed via Forage |
-| 🛠️ | AI & Computer Vision Projects | Multiple projects built end-to-end |
+| 🛠️ | AI, Web & Computer Vision Projects | Built TechSuperstar Site, Tamil Cinema Hub, and multiple AI/CV projects |
 
 </div>
 
